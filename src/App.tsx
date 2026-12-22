@@ -1,10 +1,9 @@
+import AppRoutes from './routes/routes'
+
 
 function App() {
-
   return (
-    <>
-      <h2>BL-PTMS</h2>
-    </>
+    <AppRoutes />
   )
 }
 
