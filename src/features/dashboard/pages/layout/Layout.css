@@ -1,0 +1,478 @@
+
+#root {
+  min-height: 100vh;
+}
+
+/* Main application */
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: var(--page-bg);
+  color: var(--page-text);
+}
+
+/* Light mode */
+
+.app-shell.light {
+  --page-bg: #f5f7f7;
+  --page-text: #18211f;
+  --app-divider: #e1e7e4;
+  --app-muted: #68736f;
+  --sidebar-active-bg: #e8f5ef;
+  --sidebar-active-text: #087a57;
+  --sidebar-hover: #f2f6f4;
+}
+
+/* Dark mode */
+
+.app-shell.dark {
+  --page-bg: #111817;
+  --page-text: #edf4f1;
+  --app-divider: #34413c;
+  --app-muted: #a8b6b0;
+  --sidebar-active-bg: #203b32;
+  --sidebar-active-text: #73d6b0;
+  --sidebar-hover: #26322e;
+}
+
+/* Sidebar */
+
+.desktop-drawer {
+  width: 246px;
+  flex-shrink: 0;
+}
+
+.desktop-drawer .MuiDrawer-paper {
+  position: relative;
+  height: 100vh;
+}
+
+.mobile-drawer {
+  display: none;
+}
+
+.sidebar-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 100vh;
+}
+
+/* Logo */
+
+.brand {
+  height: 61px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 15px;
+  border-bottom: 1px solid var(--app-divider);
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #159b72;
+}
+
+.brand-name {
+  font-size: 17px !important;
+  font-weight: 750 !important;
+  letter-spacing: 0.2px !important;
+}
+
+/* Navigation */
+
+.navigation {
+  padding: 9px 9px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-item {
+  border: 0;
+  width: 100%;
+  min-height: 43px;
+  padding: 0 11px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 8px;
+
+  color: var(--page-text);
+  background: transparent;
+
+  font: inherit;
+  font-size: 14px;
+  font-weight: 550;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.nav-item:hover {
+  background: var(--sidebar-hover);
+}
+
+.nav-item.active {
+  color: var(--sidebar-active-text);
+  background: var(--sidebar-active-bg);
+  font-weight: 650;
+}
+
+.nav-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 19px;
+  color: inherit;
+}
+
+.nav-icon svg {
+  font-size: 19px;
+}
+
+/* Prototype heading */
+
+.nav-section-label {
+  margin: 18px 0 5px 11px !important;
+  color: var(--app-muted);
+  font-size: 11px !important;
+  font-weight: 600 !important;
+}
+
+/* Sidebar bottom profile */
+
+.sidebar-user {
+  margin-top: auto;
+  min-height: 61px;
+
+  border-top: 1px solid var(--app-divider);
+
+  padding: 12px 15px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-avatar,
+.top-avatar {
+  width: 29px !important;
+  height: 29px !important;
+
+  background: #f0d9f1 !important;
+  color: #704278 !important;
+
+  font-size: 11px !important;
+  font-weight: 700 !important;
+}
+
+.user-details {
+  min-width: 0;
+}
+
+.user-name {
+  font-size: 13px !important;
+  font-weight: 650 !important;
+  line-height: 1.35 !important;
+}
+
+.user-role {
+  font-size: 12px !important;
+  color: var(--app-muted);
+  line-height: 1.35 !important;
+}
+
+/* Main area */
+
+.main-area {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top navigation bar */
+
+.topbar {
+  background: var(--mui-palette-background-paper) !important;
+  color: var(--mui-palette-text-primary) !important;
+
+  border-bottom: 1px solid var(--app-divider);
+
+  z-index: 2 !important;
+}
+
+.topbar-toolbar {
+  min-height: 60px !important;
+  height: 60px;
+
+  padding: 0 24px !important;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.topbar-left,
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Search */
+
+.global-search {
+  width: min(460px, 38vw);
+}
+
+.global-search .MuiOutlinedInput-root {
+  height: 40px;
+
+  background: var(--mui-palette-background-paper);
+
+  font-size: 14px;
+}
+
+.global-search .MuiOutlinedInput-notchedOutline {
+  border-color: var(--app-divider);
+}
+
+/* Project dropdown */
+
+.project-icon {
+  color: var(--mui-palette-text-secondary);
+}
+
+.project-select {
+  min-width: 218px;
+  height: 40px;
+
+  font-size: 14px !important;
+}
+
+/* Topbar profile */
+
+.topbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-left: 2px;
+  white-space: nowrap;
+}
+
+.top-profile-name {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+}
+
+/* Main content */
+
+.page-content {
+  flex: 1;
+
+  padding: 20px 28px;
+
+  background: var(--mui-palette-background-default);
+}
+
+/* Breadcrumb */
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: var(--mui-palette-text-secondary);
+
+  font-size: 13px;
+}
+
+.breadcrumb .MuiTypography-root {
+  font-size: 13px;
+  color: inherit;
+}
+
+/* Empty content area */
+
+.empty-tab-content {
+  min-height: calc(100vh - 110px);
+}
+
+/* Tablet responsive */
+
+@media (max-width: 1050px) {
+  .topbar-toolbar {
+    padding: 0 16px !important;
+  }
+
+  .global-search {
+    width: min(340px, 32vw);
+  }
+
+  .project-select {
+    min-width: 185px;
+  }
+
+  .page-content {
+    padding: 18px 20px;
+  }
+}
+
+/* Mobile responsive */
+
+@media (max-width: 760px) {
+  .desktop-drawer {
+    display: none;
+  }
+
+  .mobile-drawer {
+    display: block;
+  }
+
+  .topbar-toolbar {
+    padding: 0 10px !important;
+    gap: 8px;
+  }
+
+  .topbar-left,
+  .topbar-actions {
+    gap: 6px;
+  }
+
+  .global-search {
+    width: clamp(130px, 34vw, 260px);
+  }
+
+  .project-icon,
+  .project-select,
+  .top-profile-name {
+    display: none !important;
+  }
+
+  .topbar-profile {
+    margin-left: 0;
+  }
+
+  .page-content {
+    padding: 16px;
+  }
+}
+
+/* Small mobile screens */
+
+@media (max-width: 420px) {
+  .global-search {
+    width: 130px;
+  }
+
+  .topbar-toolbar {
+    padding: 0 6px !important;
+  }
+
+  .topbar-actions {
+    gap: 2px;
+  }
+}
+
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+.app-shell {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar stays fixed */
+.desktop-drawer {
+  flex-shrink: 0;
+  height: 100vh;
+}
+
+.desktop-drawer .MuiDrawer-paper {
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar internal layout */
+.sidebar-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Main content section */
+.main-area {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.topbar {
+  flex-shrink: 0;
+  position: relative !important;
+  z-index: 10;
+}
+
+.topbar-toolbar {
+  flex-shrink: 0;
+}
+
+.page-content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* Tab content */
+.empty-tab-content {
+  width: 100%;
+  min-height: 100%;
+}
+
+/* Mobile sidebar */
+.mobile-drawer .MuiDrawer-paper {
+  height: 100vh;
+  overflow: hidden;
+}
+
+@media (max-width: 760px) {
+  .page-content {
+    padding: 16px;
+  }
+
+  .desktop-drawer {
+    display: none;
+  }
+}
