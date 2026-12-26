@@ -40,6 +40,8 @@ import {
 
 import './Layout.css'
 import MainDashboard from '../main_dashboard/MainDashboard'
+import Projects from '../projects/Projects'
+import Tickets from '../tickets/Tickets'
 
 const SIDEBAR_WIDTH = 246
 
@@ -188,10 +190,10 @@ function DashboardLayout () {
         return <>My Work tab</>
 
       case 'tickets':
-        return <>Tickets Tab</>
+        return <Tickets/>
 
       case 'projects':
-        return <>Projects Tab</>
+        return <Projects />
 
       case 'reports':
         return <>Reports Tab</>
@@ -397,8 +399,6 @@ function DashboardLayout () {
           </AppBar>
 
           <Box className='main-area'>
-            
-
             <Box component='main' className='page-content'>
               <Box
                 className='empty-tab-content'

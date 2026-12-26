@@ -1,0 +1,229 @@
+
+.create-ticket-dialog-paper {
+  width: 100%;
+  max-width: 800px !important;
+  max-height: calc(100% - 40px);
+  margin: 20px;
+  border-radius: 13px !important;
+  overflow: hidden !important;
+
+  /* Do not set the dialog background here.
+     The MUI theme controls the background color. */
+}
+
+.create-ticket-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-height: inherit;
+  min-height: 0;
+}
+
+.create-ticket-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  padding: 12px 17px !important;
+  flex-shrink: 0;
+}
+
+.create-ticket-heading {
+  font-size: 20px !important;
+  font-weight: 750 !important;
+}
+
+.create-ticket-subtitle {
+  margin-top: 3px !important;
+  font-size: 12px !important;
+}
+
+.create-ticket-content {
+  flex: 1;
+  min-height: 0;
+  padding: 20px 17px !important;
+  overflow-y: auto !important;
+}
+
+.create-ticket-fields {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 20px 16px;
+}
+
+.ticket-field {
+  min-width: 0;
+}
+
+.project-select-field {
+  grid-column: span 4;
+}
+
+.ticket-number-field {
+  grid-column: span 2;
+}
+
+.ticket-title-field,
+.ticket-description-field {
+  grid-column: 1 / -1;
+}
+
+.ticket-field-label {
+  margin-bottom: 6px !important;
+  font-size: 12px !important;
+  font-weight: 650 !important;
+}
+
+/* Input fields */
+
+.ticket-field .MuiOutlinedInput-root {
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.ticket-field .MuiOutlinedInput-notchedOutline {
+  border-color: var(--dialog-divider, currentColor);
+}
+
+.ticket-field .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-width: 1.5px;
+}
+
+.ticket-field .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+  border-width: 1.5px;
+}
+
+.ticket-field .MuiOutlinedInput-input {
+  padding: 9px 12px;
+}
+
+.ticket-field .MuiSelect-select {
+  padding: 9px 12px;
+}
+
+.ticket-field input::placeholder,
+.ticket-field textarea::placeholder {
+  opacity: 0.8;
+}
+
+.generated-ticket-number .MuiOutlinedInput-root {
+  background-color: rgba(128, 128, 128, 0.08);
+}
+
+.generated-ticket-number .MuiInputBase-input.Mui-disabled {
+  -webkit-text-fill-color: currentColor;
+  opacity: 0.8;
+}
+
+/* Helper text */
+
+.ticket-field .MuiFormHelperText-root {
+  margin-left: 0;
+  margin-top: 5px;
+  font-size: 11px;
+}
+
+.ticket-description-field .MuiInputBase-multiline {
+  padding: 8px 12px;
+}
+
+.ticket-description-field textarea {
+  line-height: 1.5;
+}
+
+/* Footer buttons */
+
+.create-ticket-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 17px !important;
+  flex-shrink: 0;
+}
+
+.cancel-ticket-button,
+.submit-ticket-button {
+  min-height: 38px !important;
+  padding: 6px 14px !important;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+  text-transform: none !important;
+}
+
+.cancel-ticket-button {
+  border-color: var(--mui-palette-divider, #dfe3eb) !important;
+}
+
+.cancel-ticket-button:hover {
+  background-color: rgba(128, 128, 128, 0.12) !important;
+}
+
+.submit-ticket-button {
+  color: #fff !important;
+  background-color: #159b72 !important;
+  box-shadow: none !important;
+}
+
+.submit-ticket-button:hover {
+  background-color: #10845f !important;
+  box-shadow: none !important;
+}
+
+/* Tablet */
+
+@media (max-width: 700px) {
+  .create-ticket-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-select-field,
+  .ticket-number-field {
+    grid-column: span 1;
+  }
+
+  .ticket-title-field,
+  .ticket-description-field {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .create-ticket-dialog-paper {
+    max-height: calc(100% - 24px);
+    margin: 12px;
+  }
+
+  .create-ticket-title {
+    min-height: 55px;
+    padding: 10px 14px !important;
+  }
+
+  .create-ticket-heading {
+    font-size: 18px !important;
+  }
+
+  .create-ticket-content {
+    padding: 16px 14px !important;
+  }
+
+  .create-ticket-fields {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .project-select-field,
+  .ticket-number-field,
+  .ticket-title-field,
+  .ticket-description-field {
+    grid-column: 1 / -1;
+  }
+
+  .create-ticket-actions {
+    padding: 10px 14px !important;
+  }
+}
