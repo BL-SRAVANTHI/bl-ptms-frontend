@@ -1,0 +1,566 @@
+
+/* ================================
+   PROJECTS PAGE
+================================ */
+
+.projects-page {
+  width: 100%;
+  max-width: 1600px;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 0;
+  color: var(--mui-palette-text-primary);
+  box-sizing: border-box;
+}
+
+/* Page heading */
+
+.projects-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 19px;
+}
+
+.projects-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.projects-breadcrumb .MuiTypography-root {
+  font-size: 13px;
+  color: var(--mui-palette-text-secondary);
+}
+
+.projects-breadcrumb span {
+  color: var(--mui-palette-text-secondary);
+  font-size: 13px;
+}
+
+.projects-title {
+  font-size: 28px !important;
+  font-weight: 750 !important;
+  letter-spacing: -0.5px !important;
+  line-height: 1.25 !important;
+}
+
+.projects-subtitle {
+  margin-top: 3px !important;
+  color: var(--mui-palette-text-secondary);
+  font-size: 14px !important;
+}
+
+/* Create project button */
+
+.create-project-button {
+  min-height: 38px !important;
+  padding: 7px 15px !important;
+  border-radius: 8px !important;
+  background-color: #159b72 !important;
+  color: #fff !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+  white-space: nowrap;
+}
+
+.create-project-button:hover {
+  background-color: #10845f !important;
+}
+
+/* ================================
+   SEARCH AND FILTER
+================================ */
+
+.projects-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.projects-search {
+  width: 320px;
+  max-width: 100%;
+}
+
+.projects-status-filter {
+  width: 200px;
+}
+
+.projects-search .MuiOutlinedInput-root,
+.projects-status-filter .MuiOutlinedInput-root {
+  min-height: 34px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.projects-search .MuiOutlinedInput-input {
+  padding: 7px 9px;
+}
+
+.projects-search .MuiInputAdornment-root {
+  margin-right: 5px;
+}
+
+.projects-search .MuiOutlinedInput-notchedOutline,
+.projects-status-filter .MuiOutlinedInput-notchedOutline {
+  border-color: var(--mui-palette-divider);
+}
+
+.projects-search .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline,
+.projects-status-filter .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: var(--mui-palette-text-secondary);
+}
+
+/* ================================
+   PROJECT CARDS
+================================ */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 340px));
+  gap: 14px;
+  align-items: stretch;
+}
+
+.project-card {
+  min-width: 0;
+  padding: 16px 18px 14px !important;
+  border: 1px solid var(--mui-palette-divider);
+  border-radius: 13px !important;
+  background-color: var(--mui-palette-background-paper) !important;
+  color: var(--mui-palette-text-primary) !important;
+  box-shadow: 0 4px 14px rgba(20, 35, 30, 0.14) !important;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(20, 35, 30, 0.17) !important;
+}
+
+.project-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.project-code {
+  color: var(--mui-palette-text-secondary);
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+
+.project-card-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.project-status-chip,
+.project-role-chip {
+  height: 21px !important;
+  border-radius: 6px !important;
+  font-size: 10px !important;
+  font-weight: 650 !important;
+}
+
+.project-status-chip .MuiChip-label,
+.project-role-chip .MuiChip-label {
+  padding: 0 9px;
+}
+
+.project-role-chip {
+  color: #8952c9 !important;
+  background-color: rgba(149, 96, 213, 0.11) !important;
+}
+
+.project-card-title {
+  margin-bottom: 5px !important;
+  font-size: 17px !important;
+  font-weight: 750 !important;
+  line-height: 1.4 !important;
+}
+
+.project-description {
+  min-height: 43px;
+  margin-bottom: 12px !important;
+  color: var(--mui-palette-text-secondary);
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+}
+
+/* Progress */
+
+.project-progress {
+  margin-bottom: 9px;
+}
+
+.project-progress .MuiLinearProgress-root {
+  height: 7px;
+  border-radius: 20px;
+  background-color: rgba(130, 145, 138, 0.13);
+}
+
+.project-progress .MuiLinearProgress-bar {
+  border-radius: 20px;
+  background-color: #159b72;
+}
+
+/* Project statistics */
+
+.project-statistics {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  margin-bottom: 14px;
+  font-size: 12px;
+  color: var(--mui-palette-text-secondary);
+}
+
+.project-statistics strong {
+  color: var(--mui-palette-text-primary);
+  font-weight: 750;
+}
+
+.project-statistics .overdue-text,
+.project-statistics .overdue-text strong {
+  color: #d0444e;
+}
+
+/* Project manager footer */
+
+.project-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-top: 11px;
+  border-top: 1px solid var(--mui-palette-divider);
+}
+
+.project-manager {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.project-manager-avatar {
+  width: 28px !important;
+  height: 28px !important;
+  background-color: rgba(149, 96, 213, 0.17) !important;
+  color: #8952c9 !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+}
+
+.manager-name {
+  font-size: 12px !important;
+  font-weight: 650 !important;
+  white-space: nowrap;
+}
+
+.manager-role {
+  color: var(--mui-palette-text-secondary);
+  font-size: 11px !important;
+}
+
+.project-dates {
+  text-align: right;
+}
+
+.project-dates .MuiTypography-root {
+  color: var(--mui-palette-text-secondary);
+  font-size: 11px !important;
+  line-height: 1.5 !important;
+  white-space: nowrap;
+}
+
+/* Empty state */
+
+.projects-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 45px 15px !important;
+  border: 1px solid var(--mui-palette-divider);
+  border-radius: 12px !important;
+  background-color: var(--mui-palette-background-paper) !important;
+  color: var(--mui-palette-text-secondary) !important;
+}
+
+.projects-empty-state .MuiSvgIcon-root {
+  font-size: 32px;
+}
+
+.projects-empty-state .MuiTypography-root:first-of-type {
+  color: var(--mui-palette-text-primary);
+  font-weight: 700;
+}
+
+/* ================================
+   CREATE PROJECT DIALOG
+================================ */
+
+.create-project-dialog-paper {
+  max-height: calc(100% - 40px);
+  border-radius: 13px !important;
+  overflow: hidden !important;
+}
+
+.create-project-form {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  max-height: inherit;
+  height: 100%;
+}
+
+.create-project-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 60px;
+  padding: 12px 17px !important;
+  border-bottom: 1px solid var(--mui-palette-divider);
+}
+
+.create-project-title .MuiTypography-root {
+  font-size: 20px;
+  font-weight: 750;
+}
+
+.create-project-content {
+  flex: 1;
+  min-height: 0;
+  padding: 19px 17px !important;
+  overflow-y: auto !important;
+}
+
+.create-project-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px 16px;
+}
+
+.project-form-field {
+  min-width: 0;
+}
+
+.project-name-field {
+  grid-column: 1;
+}
+
+.project-code-field {
+  grid-column: 2;
+}
+
+.project-description-field {
+  grid-column: 1 / -1;
+}
+
+.project-field-label {
+  margin-bottom: 6px !important;
+  color: var(--mui-palette-text-secondary);
+  font-size: 12px !important;
+  font-weight: 650 !important;
+}
+
+.project-form-field .MuiOutlinedInput-root {
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.project-form-field .MuiOutlinedInput-notchedOutline {
+  border-color: var(--mui-palette-divider);
+}
+
+.project-form-field .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: var(--mui-palette-text-secondary);
+}
+
+.project-form-field .MuiOutlinedInput-input {
+  padding: 9px 12px;
+}
+
+.project-form-field .MuiInputBase-inputMultiline {
+  padding: 5px 0;
+}
+
+.project-form-field .MuiFormHelperText-root {
+  margin-left: 0;
+  margin-top: 5px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.project-select-placeholder {
+  color: var(--mui-palette-text-secondary);
+}
+
+.project-field-error {
+  margin-top: 5px !important;
+  color: #d0444e;
+  font-size: 11px !important;
+}
+
+/* Dialog footer */
+
+.create-project-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px 17px !important;
+  border-top: 1px solid var(--mui-palette-divider);
+  flex-shrink: 0;
+}
+
+.cancel-project-button,
+.submit-project-button {
+  min-height: 38px !important;
+  padding: 6px 14px !important;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+  text-transform: none !important;
+}
+
+.cancel-project-button {
+  color: var(--mui-palette-text-primary) !important;
+  border-color: var(--mui-palette-divider) !important;
+  background-color: var(--mui-palette-action-hover) !important;
+}
+
+.submit-project-button {
+  color: #fff !important;
+  background-color: #159b72 !important;
+  box-shadow: none !important;
+}
+
+.submit-project-button:hover {
+  background-color: #10845f !important;
+}
+
+/* ================================
+   DARK THEME
+================================ */
+
+.projects-page[data-theme='dark'] .project-card {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28) !important;
+}
+
+.projects-page[data-theme='dark'] .project-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.36) !important;
+}
+
+.projects-page[data-theme='dark'] .project-role-chip {
+  background-color: rgba(149, 96, 213, 0.2) !important;
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-card-footer {
+    flex-wrap: wrap;
+  }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+  .projects-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .create-project-button {
+    align-self: flex-start;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .projects-search,
+  .projects-status-filter {
+    width: 100%;
+  }
+
+  .projects-title {
+    font-size: 24px !important;
+  }
+
+  .create-project-fields {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .project-name-field,
+  .project-code-field,
+  .project-description-field {
+    grid-column: 1;
+  }
+
+  .create-project-content {
+    padding: 16px !important;
+  }
+
+  .create-project-title {
+    min-height: 55px;
+  }
+
+  .create-project-title .MuiTypography-root {
+    font-size: 18px;
+  }
+
+  .project-card {
+    padding: 14px !important;
+  }
+
+  .project-card-footer {
+    flex-wrap: nowrap;
+  }
+
+  .project-dates .MuiTypography-root {
+    font-size: 10px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .project-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .project-dates {
+    text-align: left;
+    padding-left: 36px;
+  }
+
+  .create-project-actions {
+    padding: 10px !important;
+  }
+}
