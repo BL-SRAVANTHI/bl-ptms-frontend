@@ -35,13 +35,17 @@ import {
   NotificationsNoneOutlined,
   ViewSidebarOutlined,
   AccountTreeOutlined,
-  Menu as MenuIcon
+  Menu as MenuIcon,
+  PeopleOutlined
 } from '@mui/icons-material'
 
 import './Layout.css'
 import MainDashboard from '../main_dashboard/MainDashboard'
 import Projects from '../projects/Projects'
 import Tickets from '../tickets/Tickets'
+import UsersAndAccess from '../usersandaccess/UsersAndAccess'
+import Privacy from '../main_dashboard/privacy/Privacy'
+import AuditAndSecurity from '../main_dashboard/audit/AuditAndSecurity'
 
 const SIDEBAR_WIDTH = 246
 
@@ -54,6 +58,7 @@ type TabId =
   | 'audit'
   | 'privacy'
   | 'about'
+  | 'users-and-access'
 
 type NavItem = {
   id: TabId
@@ -83,6 +88,11 @@ const mainNav: NavItem[] = [
     icon: <FolderOpenOutlined />
   },
   {
+    id: 'users-and-access',
+    label: 'User & access',
+    icon: <PeopleOutlined />
+  },
+  {
     id: 'reports',
     label: 'Reports',
     icon: <BarChartOutlined />
@@ -104,6 +114,7 @@ const tabTitles: Record<TabId, string> = {
   'my-work': 'My work',
   tickets: 'Tickets',
   projects: 'Projects',
+  'users-and-access': 'Users & access',
   reports: 'Reports',
   audit: 'Audit & security',
   privacy: 'Privacy',
@@ -190,19 +201,22 @@ function DashboardLayout () {
         return <>My Work tab</>
 
       case 'tickets':
-        return <Tickets/>
+        return <Tickets />
 
       case 'projects':
         return <Projects />
+
+      case 'users-and-access':
+        return <UsersAndAccess />
 
       case 'reports':
         return <>Reports Tab</>
 
       case 'audit':
-        return <>Audit Tab</>
+        return <AuditAndSecurity />
 
       case 'privacy':
-        return <>Privacy Tab</>
+        return <Privacy />
 
       case 'about':
         return <>About Tab</>

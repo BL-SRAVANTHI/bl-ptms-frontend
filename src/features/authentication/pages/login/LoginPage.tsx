@@ -32,6 +32,7 @@ import {
   requestAccess,
   type AuthUser
 } from '../../services/auth/authServices'
+import { useNavigate } from 'react-router-dom'
 
 // --------------------------------------------------
 // Login component types
@@ -96,6 +97,8 @@ function LoginPage ({
   const [isRequestingAccess, setIsRequestingAccess] = useState(false)
 
   const callbackStartedRef = useRef(false)
+
+  const navigate = useNavigate()
 
   // --------------------------------------------------
   // Google login redirect
@@ -213,16 +216,12 @@ function LoginPage ({
           case 'ACTIVE': {
             if (onLoginSuccess) {
               onLoginSuccess(authUser)
-
-              console.log('Logged in successfully')
-              console.log('User name:', authUser.fullName)
-            } else {
-              setErrorMessage(
-                'Login successful, but the application navigation is not configured.'
-              )
-
-              setScreen('login')
             }
+
+            console.log('Logged in successfully')
+            console.log('User name:', authUser.fullName)
+
+            navigate('/dashboard-layout', { replace: true })
 
             break
           }
@@ -276,7 +275,7 @@ function LoginPage ({
     }
 
     void processAuthCallback()
-  }, [onLoginSuccess])
+  }, [navigate, onLoginSuccess])
 
   // --------------------------------------------------
   // Reset login
